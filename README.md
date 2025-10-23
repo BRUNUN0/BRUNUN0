@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**BRUNUN0/BRUNUN0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Olá, eu sou o Bruno Henrique!
+- 🔭 Hoje eu trabalho com Python e outras tecnologias
+- 📘 Estudando Python, SQL Server
+<div>
+    <div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=BRUNUN0&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="150px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BRUNUN0&layout=compact&langs_count=8&theme=tokyonight" height="150px"/>
+  </div>
+</div><br>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="40" height="40"/> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="Github" with="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" width="40" height="40"/> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" width="40" height="40"/> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="40" height="40"/>        
+</div>
